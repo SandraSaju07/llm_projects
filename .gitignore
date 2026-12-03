@@ -1,2 +1,11 @@
 # Ignore the following files and directories
 .DS_Store
+
+# Python virtual env
+.venv
+
+# Environment file
+.env
+
+# Python
+__pycache__
