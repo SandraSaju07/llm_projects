@@ -1,5 +1,5 @@
-import mlflow
-from mlflow import MlflowClient
+import mlflow # type: ignore
+from mlflow import MlflowClient # type: ignore
 
 # Connect to the tracking server
 mlflow.set_tracking_uri("http://127.0.0.1:5000")

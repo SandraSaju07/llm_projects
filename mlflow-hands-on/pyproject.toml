@@ -1,0 +1,22 @@
+[project]
+name = "mlflow-hands-on"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sandra", email = "sandrasaju07@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mlflow>=3.19.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+mlflow-hands-on = "mlflow_hands_on:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
