@@ -9,3 +9,12 @@
 
 # Python
 __pycache__
+
+# mlruns folder
+mlruns/
+
+# mlartifacts folder
+mlartifacts/
+
+# DB
+mlflow.db
